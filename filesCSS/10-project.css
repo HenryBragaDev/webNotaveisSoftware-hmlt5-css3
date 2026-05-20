@@ -1,0 +1,460 @@
+/*                GERAL                 */
+* {
+    font-family: "Lato";
+
+    padding: 0;
+    margin: 0;
+
+    /* Mantêm os elementos filhos dentro do tamanho do pai   */
+    box-sizing: border-box;
+}
+
+:root {
+  /* Cores do site */
+  --main-color: #2123d9;
+  --primary-text-color: #ffffff;
+  --secondary-text-color: #0f172a;
+  --secondary-color: #64748b;
+  --tertiary-color: #eff3f4;
+  --secondary-bg-color: #0c0e5a;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    /*Mantém as imagens dentro das dimensões do pai*/
+    width: 100%;
+}
+
+i{
+    background-color: var(--main-color);
+    color: var(--primary-text-color);
+    font-size: 2.5rem;
+    padding: 2rem;
+}
+
+/* ------------------------------------ */
+/*              CABEÇALHO               */
+/* ------------------------------------ */
+#cabecalho{
+    background-image: url("../image/reuniao-projeto.png");
+    min-height: 90vh;
+    background-size: cover;
+    background-position: center;
+    color: var(--primary-text-color);
+
+    margin-bottom: 2rem;
+
+    position: relative;
+}
+
+#cabecalho-espacamento{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#empresa{
+    background-color: var(--main-color);
+    padding: 1rem;
+}
+
+#nav_bar{
+    display: flex;
+    gap: 4rem;  
+    text-transform: uppercase;
+    margin-right: 2rem;
+}
+
+#nav_bar a{
+    color: var(--primary-text-color);
+    font-weight: bold;
+}
+
+#cabecalho-texto{
+    max-width: 50%;
+    padding: 4rem;
+
+}
+
+#cabecalho-texto h2{
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+}
+
+#cabecalho-texto p{
+    font-size: 1.5rem;
+}
+
+
+/* CONTAINER PRINCIPAL */
+
+#container-principal{
+     display: flex; /*PARA COLOCAR NA HORIZONTAL */
+     flex-wrap: wrap;
+     gap: 2rem;
+}
+
+#espec-informacao{
+    flex: 2 1 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    text-align: right;
+    padding: 2rem;
+} 
+
+.secao-titulo{
+    color: var(--main-color);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.secao-subtitulo{
+    color: var(--secondary-text-color);
+    font-size: 2rem;
+}
+
+.botao{
+    background-color: var(--main-color);
+    color: var(--primary-text-color);
+    text-transform: uppercase;
+    font-size: 1.4rem;
+    font-weight: bold;
+    padding: 1.2rem 1.8rem; /*PRIMEIRO VALOR NA VERTICAL E SEGUNDO NA HORIZONTAL */
+    align-self: end;
+   
+}
+
+#espec-imagens{
+    flex: 1 1 300px;
+    position: relative; /*AJUSTE DO ICONE */
+}
+
+#espec-imagens i{
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding: 1rem;
+    font-size: 1.5rem;
+}
+
+/* ESPECIALIDADES - DIVERSOS - SERVIÇOS */
+
+#espec-diversos{
+    width: 100%;
+    display: flex;
+    padding: 2rem;
+    gap: 2rem;
+}
+
+.servicos{
+    position: relative;
+}
+
+.servicos i{
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1.5rem;
+    padding: 1rem;
+}
+
+.servico-info{
+    min-height: 250px;
+    background-color: var(--tertiary-color);
+    padding: 2rem 1.4rem;
+    margin-top: -1rem;
+}
+
+.servico-info h4{
+    text-transform: uppercase;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+/* SOBRE NÓS */
+
+#sobre{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+}
+
+#sobre-texto{
+    flex: 1 1 0;
+    background-image: url("../image/Fundo-Sobre-nos.png");
+    background-size: cover;
+    background-position: center;
+    color: var(--primary-text-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    padding: 4rem 3rem;
+}
+
+#sobre-texto i{
+    background-color: transparent;
+}
+
+.sobre-texto-titulo{
+    text-transform: uppercase;
+    color: var(--primary-text-color);
+    font-weight: bold;
+}
+
+.sobre-texto-subtitulo{
+    color: var(--primary-text-color);
+    font-size: 2rem;
+}
+
+.sobre-texto-descricao{
+    display: flex;
+    align-items: center;
+}
+
+.sobre-texto-descricao h4{
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+#sobre-nos-dados{
+    flex: 1 1 0;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 2rem;
+
+    margin-top: -1px;
+    margin-left: -1px;
+}
+
+.dados{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+#primeiro{
+    border-bottom: 1px solid var(--secondary-text-color);
+    border-right: 1px solid var(--secondary-text-color);
+}
+
+#ultimo{
+     border-top: 1px solid var(--secondary-text-color);
+    border-left: 1px solid var(--secondary-text-color);
+}
+
+#sobre-nos-dados .dados i{
+    background-color: transparent;
+    color: var(--main-color);
+    font-size: 4rem;
+    padding: 0;
+}
+
+#sobre-nos-dados .dados .total{
+    font-size: 4rem;
+    font-weight: 900;
+}
+
+#sobre-nos-dados .dados .descricao{
+    text-transform: uppercase;
+}
+
+/* COLOABORADORES */
+#time{
+    position: relative;
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+}
+
+#time h2{
+    text-align: center;
+    padding: 2rem;
+    max-width: 1200px;
+    font-size: 2.5rem;
+    margin: 0 auto;
+}
+
+#time h2 span{
+    color: var(--main-color);
+}
+
+.colaboradores{
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.colaborador-nome{
+    color: var(--main-color);
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+/* CONTATO */
+#contato{
+    background-color: var(--main-color);
+    padding-bottom: 5rem;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#contato-imagem{
+    flex: 1 1 300px;
+}
+
+#contato-informacao{
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    padding: 3rem;
+    text-align: left;
+    position: relative;
+}
+
+#contato-informacao i{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: var(--primary-text-color);
+    color: var(--main-color);
+}
+
+.contato-titulo{
+    color: var(--primary-text-color);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-controle-principal{
+    display: flex;
+    gap: 1rem;
+}
+
+#contato-informacao input, #contato-informacao textarea{
+    flex: 0.5;
+    padding: 1rem;
+    border: none;
+}
+
+input[type="submit"] {
+    cursor: pointer;
+}
+
+#contato-informacao .botao-enviar{
+    align-self: start;
+    background-color: var(--main-color);
+    color: var(--primary-text-color);
+    border: 2px solid var(--primary-text-color);
+    font-size: 1.2rem;
+    transition: 0.4s;
+}
+
+#contato-informacao .botao-enviar :hover{
+    background-color: var(--primary-text-color);
+    color: var(--main-color);
+}
+
+/* RODAPE */
+#rodape{
+    background-color: var(--secondary-bg-color);
+    color: var(--primary-text-color);
+    display: flex;
+    justify-content: space-around;
+    padding: 3rem 3rem 5rem;
+}
+
+#rodape i{
+    font-size: 1rem;
+    padding: 0.3rem;
+}
+
+#rodape a{
+    color: var(--primary-text-color);
+}
+
+.rodape-info, .rodape-links{
+    width: 20%;
+}
+
+.rodape-empresa{
+    margin-bottom: 2rem;
+}
+
+.rodape-empresa h2 {
+    background-color: var(--main-color);
+    margin-bottom: 0.5rem;
+    padding: 1rem;
+}
+
+.rodape-info p{
+    margin-bottom: 1rem;
+}
+
+.rodape-info p i{
+    background-color: transparent;
+    padding: 0;
+    color: var(--main-color);
+}
+
+.redes-sociais p{
+    margin-bottom: 1rem;
+}
+
+.redes{
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+}
+
+#rodape .redes-sociais i{
+    padding: 1rem;
+}
+
+.rodape-links h4{
+    text-transform: uppercase;
+    margin-bottom: 3rem;
+}
+
+.rodape-links nav{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.rodape-links nav a{
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--secondary-color);
+}
+
+.fone-numero{
+    display: flex;
+    border: 1px solid var(--main-color);
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.fone-info{
+    color: var(--secondary-color);
+    
+}

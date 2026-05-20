@@ -1,0 +1,16 @@
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+
+# Pastas de build (se usar algum processo de minificação ou compilação)
+dist/
+build/
+
+# Configurações locais
+.env
